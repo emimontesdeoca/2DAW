@@ -28,7 +28,7 @@
         <dependency>
             <groupId>org.hibernate</groupId>
             <artifactId>hibernate-core</artifactId>
-            <version>5.2.12.Final</version>
+            <version>5.3.20.Final</version>
         </dependency>
         <dependency>
             <groupId>mysql</groupId>
@@ -38,7 +38,7 @@
         <dependency>
             <groupId>org.primefaces</groupId>
             <artifactId>primefaces</artifactId>
-            <version>6.0</version>
+            <version>8.0.26-LTS</version>
             <type>jar</type>
         </dependency>
         <dependency>
